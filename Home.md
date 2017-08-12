@@ -1,7 +1,5 @@
-Nesse Wiki vamos construir várias coisas:
+O **LINE **é o **Laboratório de Tratamento de Informação Não Estruturada**:
 
-Listas de Contas que podemos ter.
-1. Conta na Amazon.
+Esse é um wiki de trabalho do LINE, diferente de sua [Página Web](https://line.cos.ufrj.br/), que é uma visão externa do mesmo. 
 
 
-Teste 2
